@@ -1,8 +1,11 @@
 # Summary
 
-This guide describe how to contribute to a Photon-HD5 repository (e.g. phconvert) using GitHub. For occasional, small fixes you can edit the repository directly online. But if you plan to do a substantial development that requires testing is better you do it from your local computer as described here.
+This guide describe how to contribute to a Photon-HD5 repository (e.g. `phconvert`) using GitHub. For occasional, small fixes you can edit the repository directly online, and you don;t need this guide. 
+But, if you plan to do a substantial development, it is better you do it 
+from your local computer as described here.
 
-What I describe is a typical workflow used by many open source projects. For illustration purposes. I'll assume you want to make a controbution to phconvert.
+What I describe is a typical workflow used by many open source projects. 
+For illustration purposes, I'll assume you want to make a controbution to `phconvert`.
 
 >**NOTE**: The first time there is an "involved" setup, and it may seem a little daunting. 
 > Don't despair, once you try a couple of times it becomes easier. 
