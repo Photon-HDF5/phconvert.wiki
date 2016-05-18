@@ -15,10 +15,10 @@ For illustration purposes, I'll assume you want to make a contribution to `phcon
 
 # Initial Setup
 ## 1. Fork the project
-Login on GitHub, got to the [phconvert repository page](https://github.com/Photon-HDF5/phconvert) and click on the Fork button to "fork" or copy the project under your own username (as opposed to the official version under the Photon-HDF5 organization).
+Login on GitHub, go to the [phconvert repository page](https://github.com/Photon-HDF5/phconvert) and click on the Fork button to "fork" or copy the project under your own username (as opposed to the official version under the Photon-HDF5 organization).
 
 ## 2. Clone your own fork
-Cloning means copying the project repository (with full history) in your computer. You can use the `git` command (from the terminal, i.e. cmd.exe on windows) or you can use a graphical program such as SourceTree or GitHub Desktop (both free). I personally prefer and use SourceTree but YMMV.
+Cloning means copying the project repository (with full history) on your computer. You can use the `git` command (from the terminal, i.e. cmd.exe on windows) or you can use a graphical program such as SourceTree or GitHub Desktop (both free). I personally prefer and use SourceTree but GitHub Desktop is fine too. Currently, this guide has screenshots showing how to use SourceTree.
 
 ### Step 1
 On GitHub, go the phconvert repository that you forked under your username. For example, my fork is at https://github.com/tritemio/phconvert (instead of tritemio you will have your user name)
@@ -99,4 +99,3 @@ When you have a set of changes that are ready for review and incorporation to th
 From your phconvert fork on GitHub click on the "New Pull Request" button and follow the instructions.
 
 People can leave comments on the pull request, discuss further changes. Finally, a Photon-HDF5 member can "merge" it to incorporate the modifications in the main repo.
-
