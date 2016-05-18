@@ -1,6 +1,8 @@
 # Summary
 
-This guide describes how to contribute to a Photon-HDF5 repository (e.g. `phconvert`) using GitHub. For occasional, small fixes you can edit the repository directly online, and you don't need this guide. 
+This guide describes how to contribute to a Photon-HDF5 repository (e.g. `phconvert`) using GitHub. 
+For occasional typo fix to docstrings or documentation you can edit the repository directly online, 
+and you don't need this guide. 
 But, if you plan to do a substantial development, it is better you do it 
 from your local computer as described here.
 
